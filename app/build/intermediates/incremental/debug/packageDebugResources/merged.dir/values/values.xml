@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_gold">#C9A84C</color>
+    <color name="background_light">#F4F7FA</color>
+    <color name="ic_launcher_background">#003580</color>
+    <color name="primary_blue">#003580</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#1A1A2E</color>
+    <string name="app_name">Skill Club Academy</string>
+    <style name="Theme.SkillClubAcademy" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary_blue</item>
+        <item name="android:navigationBarColor">@color/surface_white</item>
+    </style>
+</resources>

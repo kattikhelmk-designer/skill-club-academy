@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+color accent_gold
+color background_light
+color ic_launcher_background
+color primary_blue
+color surface_white
+color text_dark
+drawable ic_launcher
+drawable ic_launcher_foreground
+drawable sca_logo
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.SkillClubAcademy
+xml backup_rules
+xml data_extraction_rules
